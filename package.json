@@ -1,0 +1,23 @@
+{
+  "name": "lothelmor-desktop",
+  "version": "1.0.0",
+  "description": "LothElmor masaüstü istemcisi (web sarmalayıcı)",
+  "main": "main.js",
+  "author": "rb17877 <rb17877@users.noreply.github.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:linux": "electron-builder --linux deb rpm AppImage",
+    "dist:win": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.example.lothelmor.desktop",
+    "productName": "LothElmor",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "package.json"],
+    "linux": {
+      "category": "Network",
+      "maintainer": "rb17877 <rb17877@users.noreply.github.com>"
+    }
+  }
+}
